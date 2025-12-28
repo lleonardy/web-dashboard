@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-container">
+                <img src="icons/cube.svg" alt="logo">
+                <h2 id="logo-label">cubica</h2>
+            </div>
+            <div class="search-area">
+                <input type="search" id="search-bar" placeholder="Press Tab to search">
+            </div>
+            <div class="profile-area">
+                <div class="profile-picture">
+                    
+                </div>
+                <h4><a href="">Wicaksono Leo</a></h4>
+                <img src="icons/notifications.svg" alt="notifications" class="icon">
+                <div class="notif-dot">
+
+                </div>
+            </div>
+        </div>
+        <div class="sidebar">
+            <div class="nav">
+                <button class="btn-nav" id="btn-home">Home</button>
+                <button class="btn-nav" id="btn-profile">Profile</button>
+                <button class="btn-nav" id="btn-messages">Messages</button>
+                <button class="btn-nav" id="btn-history">History</button>
+                <button class="btn-nav" id="btn-tasks">Tasks</button>
+                <button class="btn-nav" id="btn-communities">Communities</button>
+            </div>
+            <div class="settings">
+                <button class="btn-nav" id="btn-setting">Setting</button>
+                <button class="btn-nav" id="btn-support">Support</button>
+                <button class="btn-nav" id="btn-privacy">Privacy</button>
+            </div>
+            <div class="sidebar-footer">
+                <p>
+                    Gets extra storage with cubica premium
+                </p>
+                <progress value="15" max="100">10%</progress>
+                <span>980Mb Available</span>
+            </div>
+        </div>
+        <div class="content">
+            <div class="content-header">
+                <div class="profile-area">
+                    <h4>Hello, </h4>
+                    <h4>Wicaksono Leo</h4>
+                </div>
+                <div class="buttons-area">
+                    <button class="btn btn-primary">+ New</button>
+                    <button class="btn btn-secondary">Export</button>
+                    <button class="btn btn-secondary">Share</button>
+                </div>
+            </div>
+            <div class="project-list">
+                <div class="card-header">
+                    <h3>My Projects</h3>
+                    <button class="btn btn-secondary">See more</button>
+                </div>
+                
+                <div class="card" id="card-project">
+                    <div class="thumb-project" id="thumb-studio">
+                        <div class="tags">
+                            <button class="btn btn-secondary">Design</button>
+                        </div>
+                        <a href="">
+                            <div class="project-detail">
+                                <h4>Matahachi Architectural Studio</h4>
+                                <p>Design exploration for an architecture studio landing page, venturing into new themes while gaining familiarity with landing page structure</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="thumb-project" id="thumb-presence">
+                        <div class="tags">
+                            <button class="btn btn-secondary">Design</button>
+                        </div>
+                        <a href="">
+                            <div class="project-detail">
+                                <h4>Presence - Emotionally Intelligence Companion</h4>
+                                <p>An AI companion designed to feel less like a digital assistant and more like a thoughtful friend.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="thumb-project" id="thumb-estime">
+                        <div class="tags">
+                            <button class="btn btn-secondary">Design</button>
+                        </div>
+                        <a href="">
+                            <div class="project-detail">
+                                <h4>ESTIMÉ - Designer fashion  e-commerce landing page </h4>
+                                <p>Designing an multi brand fashion e-commerce platform.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="thumb-project" id="thumb-guitar">
+                        <div class="tags">
+                            <button class="btn btn-secondary">Design</button>
+                        </div>
+                        <a href="">
+                            <div class="project-detail">
+                                <h4>Guitar learning companion application</h4>
+                                <p>Designing a guitar learning companion featuring gamified tablature and chord charts.</p>
+                            </div>
+                        </a>
+                    </div>
+               
+                </div>
+            </div>
+            <div class="announcement">
+                <div class="card-header">
+                     <h3>Announcement</h3>
+                    <button class="btn btn-secondary">See more</button>
+                </div>
+  
+                <div class="card" id="card-announcement">
+                    <a href="">
+                        <div class="article">
+                            <div class="article-content">
+                                <h5>Site maintenance</h5>
+                                <p>We’re updating the site to improve your experience. Some features may be temporarily unavailable.</p>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="">
+                        <div class="article" id="event">
+                            <div class="article-content">
+                                <h5>Community share day</h5>
+                                <p>Community Share Day is here! a day to connect, share, and grow together. Thanks for being part of our community.</p>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="">
+                        <div class="article">
+                            <div class="article-content">
+                                <h5>Update to privacy policy</h5>
+                                <p>We’ve made updates to our Privacy Policy to clarify how your data is handled and protected. The changes are now in effect. Please take a moment to review the updated policy.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="trending">
+                <div class="card-header">
+                    <h3>Trending</h3>
+                    <button class="btn btn-secondary">See more</button>
+                </div>
+                <div class="card" id="card-trending">
+                    <div class="post-trending">
+
+                        <div class="thumb-trend">
+                            <img src="images/planner.webp" alt="" height="100%" width="100%">
+                        </div>
+                        <div class="post-content">
+                            <h5><a href="">Floor plan modular builder</a></h5>
+                            <div class="poster">
+                                <div class="profile-picture" id="anin-pic"></div>
+                                <h5>Anindita Diandra</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-trending">
+
+                        <div class="thumb-trend">
+                            <img src="images/dash.webp" alt="" height="100%" width="100%">
+                        </div>
+                        <div class="post-content">
+                            <h5><a href="">Financial Dashboard</a></h5>
+                            <div class="poster">
+                                <div class="profile-picture" id="subi-pic"></div>
+                                <h5>Subianto</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-trending">
+
+                        <div class="thumb-trend">
+                            <img src="images/wrapper.webp" alt="" height="100%" width="100%">
+                        </div>
+                        <div class="post-content">
+                            <h5><a href="">Generic AI Chat Wrapper</a></h5>
+                            <div class="poster">
+                                <div class="profile-picture" id="ridwan-pic"></div>
+                                <h5>Ridwan ramadhan</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
